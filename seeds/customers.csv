@@ -1,0 +1,1001 @@
+customer_id,naame,expect_year_rev_eur,salespersonid
+c0ba92ea,Maria's Tire Shop,2170,d03ec9fe
+13b7cb81,Nina's Fish Market,9681,0fe9b69b
+84712d7e,Emma's Hair Studio,11717,7ee0be8f
+4daf05c8,Kira's Food Truck,13450,d49856db
+0e6175dc,Lena's Pet Grooming,11680,8599b8b9
+cad697ed,Tom's Pharmacy,11068,b14bca45
+17bcb342,Nina's Deli,22692,9958ff8f
+4dc65c10,Julia's Fish Market,3462,d03ec9fe
+ee396624,Kira's Ice Cream Shop,14650,70894708
+434347e8,Rick's Butcher,1287,0fe9b69b
+b2cd325d,Rob's Ice Cream Shop,23337,db6992c4
+fb4ceb64,Frank's Butcher,21666,a1670c7f
+2158b61e,Dylan's Physiotherapy,19291,c047e82e
+411bac62,Dylan's Deli,2161,70894708
+2199e97d,Nico's Nail Salon,17513,b14bca45
+f90de7af,Nina's Cafe,23721,db6992c4
+7eecbe08,Rick's Fish Market,3363,d49856db
+aecde643,Joe's Grocery,6983,1ead54e3
+51b72ddb,Chloe's Ice Cream Shop,17527,7cdbe595
+13753403,Ivy's Food Truck,9207,0fe9b69b
+3419ab67,Mike's Pharmacy,24853,9089717c
+7616ae3b,Kira's Massage Studio,15758,8599b8b9
+5db3bbff,Kira's Bike Shop,1244,9905fdcb
+692f91eb,Nina's Pub,18310,881bd0b4
+ff51034b,Oscar's Fish Market,4178,d49856db
+21a54cee,Sam's Pizzeria,3176,fef06a1e
+7efe21d1,Chloe's Butcher,6002,7ee0be8f
+9abf83a2,Vito's Grocery,1886,4b60984f
+b8058228,Lena's Nail Salon,20782,a1670c7f
+fc7dffd1,Ivy's Bike Shop,14721,7ee0be8f
+9b921361,Sophie's Bakery,13142,70894708
+cc5de834,Chloe's Donut Shop,3654,4b60984f
+0b1b5675,Joe's Barber Shop,12984,bbe7732e
+7d9f0242,Ali's Butcher,24776,7cdbe595
+95451e69,Luca's Cafe,18755,d03ec9fe
+29a8d884,Mike's Ice Cream Shop,8135,7ee0be8f
+dc3749cb,Lena's Food Truck,1320,fef06a1e
+39eab7cd,Oscar's Donut Shop,5654,a1670c7f
+8184c8b9,Joe's Fish Market,22684,3f220225
+386cc8e5,Lena's Pharmacy,24145,70894708
+fc501d64,Chloe's Sushi Bar,24238,4b60984f
+6b24acfe,Joe's Bar & Grill,22889,70894708
+44e96ce8,Kira's Coffee Shop,17131,1ead54e3
+253d4771,Julia's Bakery,11770,fef06a1e
+3ed57e69,Ivy's Bar & Grill,7553,d03ec9fe
+e7f90081,Rob's Pizzeria,21426,70894708
+12ef4f48,Luca's Pub,12559,881bd0b4
+a5432f56,Kira's Fish Market,10009,881bd0b4
+f8cfd34a,Ali's Fish Market,14482,4b60984f
+28ab540c,Maria's Smokehouse,8498,9958ff8f
+e65b612a,Maggie's Bike Shop,7636,7ee0be8f
+4c21b381,Ali's Bakery,8362,1ead54e3
+16728ab7,Maggie's Barber Shop,17395,70894708
+b0a3daa4,Joe's Ice Cream Shop,17578,7ee0be8f
+6e2202bd,Dylan's Pizzeria,3537,881bd0b4
+59595e71,Sara's Juice Bar,20226,9905fdcb
+c60972b8,Rick's Deli,16216,7cdbe595
+0c99e910,Tom's Bistro,19613,4b60984f
+f49b712d,Dylan's Hardware Store,4009,db6992c4
+94cba2f8,Anna's Flower Shop,15209,881bd0b4
+2a34a8ce,Lena's Bistro,16675,7cdbe595
+14a4e5a3,Frank's Food Truck,16029,b14bca45
+f7cb641a,Ali's Pharmacy,3077,70894708
+6055ebdc,Joe's Wine Bar,14907,db6992c4
+6021d161,Rick's Bistro,4867,b14bca45
+a5afc84f,Emma's Coffee Shop,17152,d49856db
+6d1f2c87,Sophie's Donut Shop,5873,3f220225
+4791febb,Dylan's Pub,9635,d49856db
+ea0d2641,Sara's Hair Studio,1297,3f220225
+8c47847d,Nina's Auto Repair,14095,db6992c4
+d2d82773,Anna's Nail Salon,23240,0fe9b69b
+44b45bf6,Maggie's Tire Shop,10036,d49856db
+a3ca8321,Sophie's Juice Bar,2015,9958ff8f
+7c58c273,Ben's Bistro,2384,3f220225
+f08cefff,Joe's Flower Shop,9745,d49856db
+0df260df,Emma's Physiotherapy,19734,3f220225
+9a9c25f7,Mike's Coffee Shop,18653,881bd0b4
+dc972250,Sophie's Pet Grooming,2260,d49856db
+18a3ad11,Julia's Coffee Shop,8701,d49856db
+9aea900e,Rob's Deli,21947,fef06a1e
+94b532f1,Gina's Flower Shop,24281,9958ff8f
+c5592892,Sara's Smokehouse,23056,70894708
+c8045450,Rick's Hardware Store,11401,fef06a1e
+8a6952dc,Sara's Pet Grooming,16519,b14bca45
+c042b112,Sara's Fish Market,22977,d03ec9fe
+d956849a,Frank's Bakery,12864,881bd0b4
+4ff203df,Maria's Bar & Grill,16681,b14bca45
+74cddab7,Gina's Coffee Shop,23539,d03ec9fe
+41cbd44e,Lena's Grocery,6543,4b60984f
+11a6635d,Oscar's Sushi Bar,24624,8599b8b9
+1d3af5b9,Ali's Smokehouse,22067,4b60984f
+7fa0d622,Gina's Pet Grooming,19265,d03ec9fe
+668e7e10,Ben's Pizzeria,13488,3f220225
+bdcbfb27,Nico's Physiotherapy,11079,a1670c7f
+7d7d727f,Anna's Tire Shop,11744,4b60984f
+9575b91c,Chloe's Pizzeria,4809,4b60984f
+cbe5d5aa,Ali's Hardware Store,23191,7cdbe595
+022552e4,Gina's Bike Shop,22267,d03ec9fe
+16904116,Tom's Wine Bar,8206,db6992c4
+285a477c,Sam's Nail Salon,21539,70894708
+89cad060,Vito's Ice Cream Shop,22057,9958ff8f
+924effb6,Oscar's Pizzeria,14746,fef06a1e
+a8ce5e8f,Tony's Bistro,16995,a1670c7f
+1b9251de,Julia's Smokehouse,17035,1ead54e3
+576a18ed,Kira's Grocery,12671,9905fdcb
+d72179a3,Sara's Bistro,14210,4b60984f
+5b255a23,Rob's Bar & Grill,18793,b14bca45
+ea831035,Frank's Grocery,6197,7cdbe595
+def5ed6d,Maggie's Pizzeria,16553,1ead54e3
+755359d1,Oscar's Nail Salon,8452,9089717c
+e4b1302f,Frank's Physiotherapy,9718,8599b8b9
+75083883,Gina's Donut Shop,15859,70894708
+4d4ddf56,Rob's Pub,3172,1ead54e3
+750eb654,Rob's Massage Studio,14158,bbe7732e
+d1e84c93,Emma's Juice Bar,17663,70894708
+442c12ab,Nico's Bistro,21361,c047e82e
+710e6e92,Tony's Pizzeria,20053,d49856db
+1450f919,Tony's Barber Shop,12085,db6992c4
+0731f612,Ben's Grocery,4981,9905fdcb
+497948a3,Ivy's Butcher,22153,7cdbe595
+db5f45fa,Frank's Wine Bar,6247,db6992c4
+3a4a0d2c,Oscar's Tire Shop,11553,db6992c4
+9cd64600,Leo's Juice Bar,21811,70894708
+3148f792,Leo's Wine Bar,7135,c047e82e
+e8effbe2,Vito's Hair Studio,6573,7ee0be8f
+5d591aaa,Frank's Ice Cream Shop,21515,9958ff8f
+f1bf9f75,Sophie's Pharmacy,14731,4b60984f
+a9a50acd,Emma's Hardware Store,8189,9958ff8f
+34b01478,Rick's Coffee Shop,15541,a1670c7f
+aab87114,Anna's Sushi Bar,11878,1ead54e3
+4df34962,Julia's Grocery,12087,bbe7732e
+7c58c7f3,Sam's Sushi Bar,14667,c047e82e
+185fa624,Joe's Pub,21919,fef06a1e
+2c7c9840,Rob's Tire Shop,3776,fef06a1e
+0a74ae85,Sara's Donut Shop,10311,fef06a1e
+f164f135,Luca's Smokehouse,8697,7cdbe595
+b124932b,Anna's Deli,15629,d49856db
+b26df855,Oscar's Food Truck,9386,d03ec9fe
+7d76f0cf,Ben's Juice Bar,18046,7cdbe595
+f0d65d29,Kira's Hair Studio,9044,70894708
+cbb81ce1,Kira's Pizzeria,21602,b14bca45
+d3552a6f,Sara's Bar & Grill,10615,bbe7732e
+c04b4ce7,Sophie's Tire Shop,16034,1ead54e3
+a611d8fe,Sara's Bike Shop,6060,d03ec9fe
+5d088ee3,Frank's Hardware Store,11900,0fe9b69b
+353ad60b,Julia's Flower Shop,23258,b14bca45
+d2edd325,Maria's Auto Repair,6581,db6992c4
+ae56df33,Leo's Food Truck,3014,3f220225
+fbf79f62,Emma's Barber Shop,21173,c047e82e
+60339eba,Joe's Tire Shop,13997,d49856db
+9cdc93bf,Ivy's Pizzeria,11635,9958ff8f
+6fb882aa,Julia's Pizzeria,14648,0fe9b69b
+4a3d65db,Kira's Smokehouse,8148,4b60984f
+b002c119,Kira's Flower Shop,19748,8599b8b9
+40ec104f,Nina's Coffee Shop,15022,3f220225
+3281f2c2,Emma's Auto Repair,21013,d03ec9fe
+b636268c,Ben's Wine Bar,6919,9089717c
+a1549dd4,Maria's Pet Grooming,16886,d49856db
+a9561bf8,Anna's Wine Bar,23059,b14bca45
+4a1e6fda,Emma's Bakery,7638,9958ff8f
+2ee8f747,Gina's Juice Bar,5651,bbe7732e
+a52a5e7a,Sophie's Barber Shop,1609,7ee0be8f
+360e2757,Kira's Donut Shop,8940,0fe9b69b
+c23e7487,Rick's Auto Repair,11348,7ee0be8f
+e32162da,Vito's Cafe,4866,8599b8b9
+167078d7,Sam's Fish Market,17755,7ee0be8f
+4887dc7a,Rick's Pub,24382,db6992c4
+cd033e7e,Sam's Auto Repair,17999,fef06a1e
+77fd1b7d,Chloe's Hair Studio,24295,b14bca45
+c6571600,Nico's Deli,23394,1ead54e3
+fb078f5e,Sara's Flower Shop,3253,1ead54e3
+24cc17bb,Mike's Nail Salon,5942,1ead54e3
+9123b114,Kira's Deli,13330,db6992c4
+45dfad5c,Ivy's Hair Studio,1864,7cdbe595
+d11b551c,Nico's Flower Shop,2268,8599b8b9
+995c694a,Ivy's Bakery,8454,7ee0be8f
+dae60319,Ivy's Nail Salon,14666,8599b8b9
+786f334c,Lena's Bar & Grill,21955,fef06a1e
+fa6bd662,Ali's Cafe,13370,70894708
+a472cf7c,Nico's Pub,6229,b14bca45
+d8a05f8e,Ben's Deli,17309,d49856db
+6b30e853,Oscar's Pub,19621,7cdbe595
+195afddf,Ali's Ice Cream Shop,5054,9905fdcb
+48ae4d9f,Mike's Deli,1935,8599b8b9
+6c4339ca,Nico's Cafe,13172,4b60984f
+6452d864,Ivy's Grocery,23778,9905fdcb
+994caeaf,Tom's Physiotherapy,11530,d49856db
+e989f510,Chloe's Pet Grooming,16560,9089717c
+51057633,Maria's Pizzeria,17156,70894708
+4e3c4472,Maria's Hardware Store,17709,9958ff8f
+0cc49aeb,Anna's Massage Studio,10726,9089717c
+dcd12dbc,Tony's Donut Shop,8774,9958ff8f
+ca6b144d,Kira's Butcher,21245,881bd0b4
+74d0edcf,Julia's Juice Bar,2985,db6992c4
+f05af3ab,Lena's Butcher,15252,a1670c7f
+0bec9b8b,Joe's Bakery,22316,db6992c4
+4d2329e7,Nico's Ice Cream Shop,5603,bbe7732e
+1a7015cb,Ali's Physiotherapy,20162,3f220225
+865161d7,Vito's Fish Market,16960,7ee0be8f
+6a4beff7,Anna's Hair Studio,10462,3f220225
+3888fc72,Nina's Juice Bar,15166,70894708
+7c3ef909,Nina's Massage Studio,8754,70894708
+e61ad63f,Joe's Hardware Store,15246,bbe7732e
+df9cf8bb,Mike's Donut Shop,5078,9089717c
+5dd6e2fa,Leo's Smokehouse,13853,c047e82e
+dc9625af,Anna's Ice Cream Shop,18751,0fe9b69b
+dcf30b08,Oscar's Smokehouse,5042,c047e82e
+1ba8aac3,Sophie's Physiotherapy,17284,8599b8b9
+00939f19,Ivy's Deli,15389,881bd0b4
+741f6380,Rob's Pharmacy,3575,1ead54e3
+5b7aa09d,Leo's Hardware Store,7754,881bd0b4
+bb0ee9ad,Joe's Nail Salon,18965,0fe9b69b
+17a0be66,Ben's Tire Shop,2986,9089717c
+b7856b46,Anna's Pizzeria,19624,9958ff8f
+34419831,Mike's Sushi Bar,21350,70894708
+21231446,Mike's Tire Shop,24988,0fe9b69b
+07d5f886,Chloe's Bakery,16470,a1670c7f
+62748113,Sophie's Grocery,6968,9905fdcb
+f57fed23,Nina's Food Truck,8493,b14bca45
+255e7244,Dylan's Cafe,5103,9089717c
+4f0df848,Sam's Pub,3076,a1670c7f
+e879683e,Dylan's Coffee Shop,22615,1ead54e3
+14ca240c,Joe's Pet Grooming,3994,3f220225
+740c1e3d,Sophie's Pizzeria,4744,1ead54e3
+cde4fd33,Leo's Barber Shop,15466,db6992c4
+7a4fb9a0,Ali's Coffee Shop,15523,9089717c
+4ec961d9,Luca's Pet Grooming,6594,9905fdcb
+80ba9ed5,Nico's Food Truck,8531,7cdbe595
+1f7a36b1,Sam's Pharmacy,8371,1ead54e3
+76f4507a,Oscar's Pharmacy,15547,fef06a1e
+d4477a79,Tom's Sushi Bar,19028,881bd0b4
+7b13e6ba,Sara's Pharmacy,4144,9089717c
+091fc95e,Julia's Bistro,14990,b14bca45
+a4000bda,Dylan's Hair Studio,15083,c047e82e
+e0f40409,Vito's Flower Shop,17626,8599b8b9
+3d7aaf48,Tony's Food Truck,21469,fef06a1e
+0bc196f0,Gina's Bistro,8954,7ee0be8f
+650eaa5f,Ali's Massage Studio,8269,9958ff8f
+916c458c,Vito's Smokehouse,8130,db6992c4
+57165767,Frank's Barber Shop,7828,9958ff8f
+effddebb,Kira's Wine Bar,9844,70894708
+49f7b849,Tony's Ice Cream Shop,15220,b14bca45
+62bbc857,Lena's Donut Shop,7331,db6992c4
+755e78e3,Lena's Hardware Store,20896,d49856db
+fae92080,Maggie's Nail Salon,14397,9958ff8f
+048d8ea3,Chloe's Grocery,18883,c047e82e
+28169880,Dylan's Butcher,11291,fef06a1e
+c2d72656,Sam's Flower Shop,19542,4b60984f
+c899b464,Dylan's Sushi Bar,11164,fef06a1e
+d26ea6e5,Maria's Donut Shop,22546,b14bca45
+81f15fa4,Sophie's Hardware Store,11450,9958ff8f
+929c36cb,Julia's Cafe,21423,9089717c
+d53c01e2,Leo's Coffee Shop,3035,a1670c7f
+a6369309,Chloe's Wine Bar,12463,9905fdcb
+e39c4255,Kira's Bar & Grill,8977,d49856db
+ff6e7520,Sara's Nail Salon,18241,bbe7732e
+bc976b48,Luca's Barber Shop,21207,70894708
+4beaec2b,Sara's Auto Repair,24154,fef06a1e
+34ca2cb2,Maria's Deli,13182,9958ff8f
+bd2b3f27,Tony's Wine Bar,1298,9958ff8f
+4ee75aeb,Emma's Grocery,24628,b14bca45
+e4edd32b,Rick's Donut Shop,1923,0fe9b69b
+d2fc60a5,Oscar's Bike Shop,21616,7ee0be8f
+f3295b23,Nico's Bar & Grill,14331,4b60984f
+645b875f,Maggie's Physiotherapy,21690,bbe7732e
+de7b6bcd,Julia's Auto Repair,20183,4b60984f
+1d99ddea,Emma's Food Truck,7578,fef06a1e
+8fe55f73,Joe's Bike Shop,5875,7cdbe595
+36545e4f,Maggie's Cafe,22710,7ee0be8f
+08b24e77,Ivy's Pub,13254,fef06a1e
+6f229eb4,Kira's Juice Bar,23966,c047e82e
+32836901,Sam's Ice Cream Shop,19186,b14bca45
+a605eac4,Mike's Cafe,11905,4b60984f
+bc0467a0,Tom's Bike Shop,14353,fef06a1e
+4b00f153,Emma's Donut Shop,16882,a1670c7f
+7f5a4a90,Sam's Bistro,20041,7cdbe595
+e8b88a6f,Maggie's Fish Market,20730,0fe9b69b
+cae6b0b4,Frank's Massage Studio,10663,0fe9b69b
+03cc8154,Rob's Hardware Store,20333,4b60984f
+37220eb9,Frank's Smokehouse,1941,8599b8b9
+27a08c61,Vito's Deli,2907,9905fdcb
+d94c4018,Maggie's Sushi Bar,5837,bbe7732e
+04bfc893,Luca's Deli,14680,d49856db
+607af788,Lena's Bakery,18627,7ee0be8f
+f0df6125,Ben's Pharmacy,6696,c047e82e
+7cdc751e,Leo's Pizzeria,17226,9089717c
+865d0836,Lena's Barber Shop,14543,a1670c7f
+d72946fe,Maria's Barber Shop,13615,fef06a1e
+66e8caee,Ali's Pet Grooming,2466,fef06a1e
+97e54087,Maria's Fish Market,21341,9905fdcb
+87f269ab,Gina's Sushi Bar,19350,9905fdcb
+0881bbe3,Vito's Coffee Shop,1375,fef06a1e
+0e0d754b,Nina's Physiotherapy,1262,8599b8b9
+f7fd6605,Nico's Grocery,21746,0fe9b69b
+05a26f29,Julia's Pet Grooming,23886,d03ec9fe
+8b1651e0,Kira's Barber Shop,12580,d03ec9fe
+356cfb7b,Sara's Coffee Shop,11136,7ee0be8f
+10758f2c,Mike's Hardware Store,8833,4b60984f
+eb7ffa19,Luca's Wine Bar,2893,881bd0b4
+b13f4e70,Ben's Physiotherapy,9106,3f220225
+b80b102f,Tom's Massage Studio,12826,bbe7732e
+cd94e1fa,Tony's Butcher,2652,881bd0b4
+7d4be88e,Maria's Pharmacy,22924,70894708
+377301a5,Leo's Flower Shop,21276,1ead54e3
+2ac6932b,Sara's Ice Cream Shop,1599,8599b8b9
+ebe841a3,Ivy's Smokehouse,22199,9905fdcb
+a52f0e03,Tony's Bakery,19296,70894708
+b9732764,Dylan's Barber Shop,9792,d49856db
+5d0e5820,Rick's Massage Studio,21597,a1670c7f
+2d13d478,Oscar's Butcher,4637,a1670c7f
+38bb47ec,Kira's Bistro,11355,9905fdcb
+027710fd,Tom's Hair Studio,16989,c047e82e
+d00c046e,Lena's Pub,10290,9905fdcb
+fccb3668,Dylan's Pharmacy,6599,b14bca45
+3ca4368d,Emma's Fish Market,23832,881bd0b4
+7c9714a7,Maria's Pub,15342,fef06a1e
+031928b1,Kira's Tire Shop,14945,70894708
+5348bbd9,Sophie's Hair Studio,11762,8599b8b9
+7d6911d5,Leo's Bike Shop,15312,1ead54e3
+d41a87fe,Mike's Pizzeria,8382,c047e82e
+f419f226,Gina's Bakery,9982,9089717c
+ad884ea4,Dylan's Ice Cream Shop,20953,9958ff8f
+7fa8bd51,Nina's Wine Bar,8707,db6992c4
+430f1cfe,Ivy's Physiotherapy,18130,db6992c4
+8cdd3797,Ivy's Bistro,5633,7cdbe595
+18147255,Rob's Barber Shop,18304,0fe9b69b
+948f4f22,Maggie's Deli,10269,d49856db
+d8ab0eeb,Sara's Deli,14778,9089717c
+c050cb99,Dylan's Bar & Grill,8008,7cdbe595
+e6c1bf6e,Nico's Pharmacy,16523,bbe7732e
+c99d9712,Gina's Fish Market,19765,fef06a1e
+201e4ac5,Anna's Auto Repair,4618,1ead54e3
+82ed6767,Nina's Sushi Bar,21827,8599b8b9
+44f58afc,Vito's Sushi Bar,1272,1ead54e3
+8e574d6a,Sam's Juice Bar,14007,fef06a1e
+c588af2d,Luca's Hardware Store,19157,c047e82e
+45940e28,Anna's Donut Shop,3547,1ead54e3
+64b5646d,Tom's Food Truck,4164,1ead54e3
+a4167e38,Oscar's Coffee Shop,22164,d49856db
+418f432f,Tony's Fish Market,15414,c047e82e
+a2b1cabc,Rick's Hair Studio,15327,c047e82e
+57276a6b,Gina's Pharmacy,16576,b14bca45
+706f7fa1,Leo's Deli,1946,a1670c7f
+492ef74c,Sam's Food Truck,15693,fef06a1e
+aae41a15,Emma's Bike Shop,17890,3f220225
+34ebdc17,Luca's Sushi Bar,16540,b14bca45
+86d3cb98,Dylan's Flower Shop,7719,db6992c4
+5e4fe6aa,Sam's Bar & Grill,9435,70894708
+4ed7696a,Oscar's Grocery,12350,b14bca45
+cd8cba6b,Vito's Juice Bar,23744,d03ec9fe
+0b6dc303,Gina's Grocery,4590,9958ff8f
+1ef5fa62,Sam's Cafe,11064,4b60984f
+27ec52e2,Luca's Physiotherapy,18576,c047e82e
+5a062b81,Rob's Bakery,18848,0fe9b69b
+d1fa1690,Rick's Nail Salon,1390,7ee0be8f
+7db87c84,Ben's Donut Shop,22999,d49856db
+04c14e79,Gina's Barber Shop,13668,70894708
+a1b7d143,Anna's Food Truck,12569,1ead54e3
+a9295554,Mike's Barber Shop,14029,70894708
+2da3981c,Rob's Nail Salon,23490,a1670c7f
+08866e32,Maggie's Auto Repair,14107,c047e82e
+dd556a87,Ben's Flower Shop,3560,3f220225
+ab3b7de1,Sophie's Smokehouse,6867,8599b8b9
+b746ab40,Mike's Bar & Grill,16284,d49856db
+ca10801c,Tony's Deli,2211,d49856db
+cf1d50eb,Tom's Pizzeria,10121,7ee0be8f
+f9845d30,Emma's Wine Bar,2539,4b60984f
+18494a09,Gina's Wine Bar,18027,a1670c7f
+0162429c,Kira's Pub,9693,fef06a1e
+116992cb,Ali's Donut Shop,9921,7cdbe595
+1fe36560,Lena's Physiotherapy,18667,9905fdcb
+8cf5ba11,Rob's Smokehouse,11310,3f220225
+c6e0fde9,Leo's Donut Shop,24729,8599b8b9
+77f9c40d,Vito's Wine Bar,13744,7cdbe595
+1d9ca35c,Sara's Pizzeria,5386,c047e82e
+0b35166a,Nina's Hair Studio,18303,9905fdcb
+df5f14e8,Ivy's Wine Bar,13242,9089717c
+fca02c14,Ali's Bistro,19723,7ee0be8f
+8d11e316,Nico's Tire Shop,15257,c047e82e
+b19330af,Dylan's Juice Bar,9947,70894708
+27a7f14d,Nico's Smokehouse,14946,0fe9b69b
+a894f0fa,Dylan's Donut Shop,6930,c047e82e
+e4c62db8,Emma's Bistro,6402,9958ff8f
+0883fd24,Mike's Grocery,23047,0fe9b69b
+6aa86b79,Oscar's Bistro,17017,1ead54e3
+ec3a5496,Luca's Bike Shop,22659,1ead54e3
+511438ff,Tom's Juice Bar,1507,1ead54e3
+7b5938ab,Tony's Juice Bar,2436,8599b8b9
+a8ae1d3c,Oscar's Physiotherapy,12618,1ead54e3
+181a90e9,Vito's Pharmacy,9750,fef06a1e
+e3a6b5db,Sam's Hair Studio,17122,a1670c7f
+8a27853d,Maggie's Ice Cream Shop,8354,1ead54e3
+ddb6ee12,Joe's Donut Shop,12294,7ee0be8f
+d76b03be,Julia's Massage Studio,21900,3f220225
+653b7764,Mike's Food Truck,14840,d49856db
+2c4e4e72,Maria's Sushi Bar,21006,bbe7732e
+c59b4704,Tony's Grocery,5399,db6992c4
+d3144ad3,Emma's Deli,6037,bbe7732e
+566f0b35,Sophie's Wine Bar,16848,0fe9b69b
+9234f1be,Dylan's Wine Bar,4715,bbe7732e
+91a50603,Frank's Coffee Shop,15877,9905fdcb
+09034dc7,Mike's Wine Bar,8837,9089717c
+4abbe3a0,Ali's Wine Bar,2301,7cdbe595
+ec4370ff,Lena's Juice Bar,8370,fef06a1e
+74fceb19,Frank's Bike Shop,22569,a1670c7f
+3038732d,Tony's Coffee Shop,19539,0fe9b69b
+7c17bc93,Vito's Donut Shop,7411,9089717c
+ebae1363,Tony's Sushi Bar,7365,7ee0be8f
+724389ee,Luca's Flower Shop,16449,1ead54e3
+beaf5e5a,Rick's Food Truck,1692,a1670c7f
+8d59688c,Sara's Tire Shop,2478,9958ff8f
+9a9a9fff,Lena's Bike Shop,7396,8599b8b9
+e711e982,Nina's Pharmacy,9448,b14bca45
+d3edc15b,Nina's Bike Shop,11622,d49856db
+90903173,Leo's Bakery,17825,881bd0b4
+1b36924d,Tom's Fish Market,11073,7ee0be8f
+b0e807b4,Tom's Deli,3646,7ee0be8f
+e098f5e7,Ben's Massage Studio,6209,7cdbe595
+e0a12754,Luca's Fish Market,7533,d03ec9fe
+ffedccc3,Dylan's Bistro,22061,db6992c4
+186ebbe1,Gina's Food Truck,8211,b14bca45
+45eda033,Ben's Hardware Store,10927,9905fdcb
+6442ff98,Tom's Smokehouse,12927,4b60984f
+de4163bb,Maria's Butcher,20029,8599b8b9
+d74e9492,Sophie's Fish Market,10316,1ead54e3
+11ce43ed,Dylan's Smokehouse,13177,d49856db
+6bfc79ff,Sara's Cafe,11846,70894708
+edf8b3f3,Gina's Cafe,8933,7ee0be8f
+e2a65183,Maggie's Pharmacy,6476,70894708
+5aa6051f,Leo's Nail Salon,14853,70894708
+6c0ad1a9,Maria's Bike Shop,8928,3f220225
+3f5e8ce7,Nina's Donut Shop,3080,db6992c4
+839f244e,Nina's Nail Salon,7089,d49856db
+80e1c1ea,Leo's Ice Cream Shop,24780,d03ec9fe
+a1b62cd9,Rob's Cafe,8797,1ead54e3
+1d04653b,Vito's Pizzeria,18245,c047e82e
+1e0bdf2c,Maggie's Wine Bar,9346,9905fdcb
+986bdf14,Emma's Pub,20878,db6992c4
+1331848a,Dylan's Food Truck,1904,b14bca45
+8094b261,Nico's Massage Studio,18653,d03ec9fe
+15527225,Sophie's Cafe,17788,8599b8b9
+96da3dad,Julia's Pub,10974,8599b8b9
+7ba11707,Ben's Sushi Bar,2184,9089717c
+9da4df64,Tom's Donut Shop,2725,4b60984f
+58728d14,Chloe's Fish Market,12380,3f220225
+dbf35a01,Ali's Tire Shop,14057,9958ff8f
+8ebeb437,Nico's Donut Shop,23195,b14bca45
+24bf06d6,Sam's Barber Shop,6606,9905fdcb
+303d4f19,Vito's Bike Shop,4956,b14bca45
+fe50ba3b,Sara's Sushi Bar,17555,3f220225
+703baa6d,Kira's Physiotherapy,19690,bbe7732e
+b9d02749,Sam's Tire Shop,17081,1ead54e3
+3f40475c,Kira's Pet Grooming,1421,db6992c4
+a9eb450d,Anna's Smokehouse,6540,db6992c4
+81658d53,Kira's Cafe,17288,d49856db
+d1ca0895,Sophie's Auto Repair,16966,d49856db
+f5add556,Julia's Wine Bar,16882,0fe9b69b
+cb50a475,Tony's Auto Repair,5675,9089717c
+78f22612,Nina's Bar & Grill,10082,4b60984f
+1e93b260,Tony's Physiotherapy,14009,db6992c4
+a7d26f18,Ivy's Flower Shop,7748,a1670c7f
+e20185c7,Tony's Cafe,7103,bbe7732e
+75ec32e2,Oscar's Wine Bar,18857,3f220225
+27310037,Rob's Bike Shop,20627,1ead54e3
+1ced4817,Chloe's Bike Shop,19565,db6992c4
+4b6bdea2,Sara's Massage Studio,20480,9089717c
+edf225eb,Emma's Massage Studio,24030,9089717c
+2a5d5306,Mike's Smokehouse,12348,9958ff8f
+4faab8ef,Sam's Deli,10782,9958ff8f
+65a5199f,Luca's Nail Salon,6882,db6992c4
+702cd9cf,Gina's Nail Salon,23366,7cdbe595
+8d64dc1a,Mike's Physiotherapy,6798,b14bca45
+cd827c3f,Emma's Pet Grooming,10627,9089717c
+3a56a1d9,Nico's Coffee Shop,9415,1ead54e3
+b4405117,Ivy's Sushi Bar,13466,1ead54e3
+ae945e56,Emma's Pharmacy,10846,9089717c
+a425416a,Vito's Barber Shop,13720,a1670c7f
+8d19afa4,Sophie's Ice Cream Shop,10145,9958ff8f
+80f926b5,Maggie's Bar & Grill,5524,7ee0be8f
+d716fd88,Leo's Butcher,7559,9958ff8f
+451ab813,Joe's Massage Studio,8620,8599b8b9
+80bb4a52,Joe's Smokehouse,20158,d49856db
+f49aa349,Lena's Pizzeria,23057,0fe9b69b
+e6c2c176,Ivy's Hardware Store,4124,c047e82e
+085cff69,Luca's Food Truck,9671,d03ec9fe
+7ece1474,Mike's Bistro,12706,c047e82e
+78b3b3e8,Chloe's Deli,18737,3f220225
+a21b8310,Chloe's Pub,13070,bbe7732e
+9073e6b7,Frank's Pharmacy,21238,db6992c4
+e452700d,Sara's Barber Shop,9134,db6992c4
+035b112d,Rob's Juice Bar,1924,7ee0be8f
+2939cf2e,Leo's Bistro,19554,9905fdcb
+9dab0525,Maggie's Flower Shop,6506,d49856db
+823e2541,Nina's Pizzeria,14650,c047e82e
+bb3db256,Frank's Bar & Grill,3395,c047e82e
+a9975ff2,Sophie's Deli,16310,db6992c4
+867038cf,Julia's Sushi Bar,9226,d49856db
+6c91081f,Gina's Butcher,12781,bbe7732e
+3308d9a1,Luca's Ice Cream Shop,6515,881bd0b4
+21095b6b,Rob's Fish Market,20054,881bd0b4
+bd0b7c0d,Tom's Grocery,4365,70894708
+f35cf7e6,Gina's Deli,17972,db6992c4
+8671bc47,Anna's Bistro,12410,d49856db
+f6f1e6d8,Maggie's Pub,20522,1ead54e3
+22820583,Rob's Donut Shop,10095,9905fdcb
+8afcbf47,Sophie's Butcher,24047,db6992c4
+5437ae09,Rick's Grocery,21470,a1670c7f
+79c0ae71,Sara's Bakery,11361,1ead54e3
+317ef618,Ivy's Fish Market,9531,1ead54e3
+b373cf95,Nina's Barber Shop,5270,70894708
+9120fe57,Lena's Smokehouse,23403,db6992c4
+05490379,Lena's Sushi Bar,10906,3f220225
+e9f09516,Anna's Bike Shop,17940,0fe9b69b
+73090b7a,Tom's Pet Grooming,12279,d49856db
+30ca4ca1,Chloe's Nail Salon,6452,b14bca45
+7d7230db,Ben's Smokehouse,20951,7cdbe595
+f58dce97,Vito's Bistro,21283,9905fdcb
+bf8df9c0,Nina's Ice Cream Shop,7477,d49856db
+aef5ffb5,Rob's Coffee Shop,24884,3f220225
+009516f4,Maria's Juice Bar,18400,db6992c4
+077517bc,Maggie's Massage Studio,7470,9905fdcb
+28160502,Vito's Food Truck,3062,a1670c7f
+77d5ca7a,Mike's Juice Bar,10030,9905fdcb
+fa96faf9,Vito's Pub,21705,db6992c4
+9c85d244,Anna's Butcher,20880,fef06a1e
+b0dd9def,Ben's Bakery,2813,b14bca45
+17294314,Joe's Hair Studio,12671,d49856db
+ecfe6b7e,Emma's Pizzeria,23640,1ead54e3
+e3114ebb,Anna's Hardware Store,15308,4b60984f
+041d68a0,Nico's Hair Studio,3313,c047e82e
+6c92591f,Emma's Smokehouse,10706,70894708
+ca7a4074,Tom's Auto Repair,18615,d03ec9fe
+98656766,Sara's Butcher,10837,c047e82e
+7ea5294d,Sophie's Flower Shop,6831,7ee0be8f
+7812b186,Rob's Flower Shop,20383,8599b8b9
+2ac0542d,Mike's Auto Repair,20824,c047e82e
+09fd46fd,Anna's Cafe,5056,881bd0b4
+e8508ec5,Nina's Butcher,1305,c047e82e
+33b60c26,Kira's Nail Salon,15347,d03ec9fe
+7ab04eb5,Julia's Bar & Grill,2689,70894708
+8809372a,Ivy's Ice Cream Shop,4917,881bd0b4
+2960c2f6,Lena's Hair Studio,24464,8599b8b9
+04cd0332,Gina's Pub,3936,9958ff8f
+5bec0399,Rick's Bakery,4862,fef06a1e
+180882f0,Dylan's Bakery,15506,7cdbe595
+c2691c0c,Rick's Pharmacy,15318,b14bca45
+3207098b,Kira's Bakery,16300,d03ec9fe
+28a30d4d,Maggie's Bakery,6649,70894708
+58bd9686,Sara's Wine Bar,20645,8599b8b9
+9444c9f1,Oscar's Deli,19203,881bd0b4
+69099336,Ben's Bar & Grill,16674,db6992c4
+0abc7dec,Ben's Pub,18726,a1670c7f
+e6a3242a,Luca's Bakery,6560,1ead54e3
+ae7f8236,Tom's Barber Shop,16451,1ead54e3
+9444ac61,Rick's Sushi Bar,19610,8599b8b9
+f4a8ef58,Tom's Pub,2079,881bd0b4
+73929b93,Maria's Wine Bar,14983,fef06a1e
+5edaf2fe,Joe's Coffee Shop,21590,1ead54e3
+f85342fa,Sam's Grocery,23664,7ee0be8f
+1852348b,Tom's Bakery,16327,4b60984f
+c5f8c748,Maggie's Juice Bar,13755,fef06a1e
+95d85552,Oscar's Ice Cream Shop,8235,3f220225
+e3ed7295,Tony's Pub,18197,fef06a1e
+4c22bd52,Leo's Massage Studio,22473,d49856db
+3a7e2ef2,Nina's Bistro,3031,881bd0b4
+c458caab,Emma's Flower Shop,9514,1ead54e3
+06fa2644,Tony's Bar & Grill,10095,9089717c
+21fed1d8,Nina's Smokehouse,15287,9905fdcb
+a1abdb22,Sam's Donut Shop,6911,9089717c
+ab7116c9,Julia's Food Truck,12695,0fe9b69b
+932b24ed,Ivy's Massage Studio,20037,db6992c4
+ec0b5f5f,Gina's Smokehouse,4340,4b60984f
+c3687740,Ali's Hair Studio,8876,1ead54e3
+9f8a8219,Rick's Cafe,16896,d03ec9fe
+53a76b8a,Oscar's Flower Shop,13435,d49856db
+80104107,Maggie's Hardware Store,2141,9958ff8f
+bb6a4be4,Ali's Pub,20281,4b60984f
+b7f48132,Frank's Flower Shop,10281,fef06a1e
+3b5287d0,Gina's Auto Repair,21425,d49856db
+b812edee,Ben's Cafe,3038,4b60984f
+68a4673d,Leo's Sushi Bar,5270,7cdbe595
+e33f579d,Maggie's Bistro,11046,1ead54e3
+f46c4868,Rick's Wine Bar,5683,4b60984f
+c299c6bb,Frank's Donut Shop,17878,3f220225
+f28a7f2b,Tony's Hardware Store,8116,d49856db
+2dbfa92b,Ben's Ice Cream Shop,2784,9089717c
+7a80cfd3,Dylan's Pet Grooming,20894,4b60984f
+71ddf822,Sophie's Bar & Grill,4786,9089717c
+4857c579,Ben's Pet Grooming,22650,7cdbe595
+b3934679,Nina's Hardware Store,10190,9089717c
+c5fb53e0,Gina's Hair Studio,6428,0fe9b69b
+54aa12e0,Maggie's Smokehouse,7681,4b60984f
+5005d698,Lena's Ice Cream Shop,7893,c047e82e
+0bd1e4e7,Sara's Physiotherapy,13661,bbe7732e
+06750a2d,Chloe's Cafe,15892,d49856db
+cdcde690,Rob's Wine Bar,10643,fef06a1e
+4061d120,Maria's Food Truck,10943,bbe7732e
+4db4e34b,Oscar's Juice Bar,11472,db6992c4
+8b6dbf2e,Frank's Pizzeria,13992,c047e82e
+44497bce,Luca's Bar & Grill,22042,d49856db
+0d281b00,Sara's Food Truck,24466,d03ec9fe
+0929b1fb,Oscar's Hardware Store,12126,bbe7732e
+7b76eaa0,Rob's Grocery,7869,a1670c7f
+0a182b8d,Gina's Bar & Grill,24991,4b60984f
+14c06122,Sam's Massage Studio,8669,9958ff8f
+d214cdd6,Joe's Auto Repair,12538,a1670c7f
+9360d7ec,Vito's Hardware Store,11065,1ead54e3
+6778e2e4,Luca's Juice Bar,23603,881bd0b4
+934c7ce3,Chloe's Flower Shop,21918,7ee0be8f
+bf2fbfa3,Sam's Butcher,23363,9905fdcb
+4422aacb,Oscar's Pet Grooming,11171,b14bca45
+d81661ae,Nico's Juice Bar,18696,1ead54e3
+2797464e,Joe's Butcher,3962,881bd0b4
+1799d8ff,Emma's Bar & Grill,14851,8599b8b9
+23aeda5f,Ali's Barber Shop,20322,1ead54e3
+5ac16317,Vito's Pet Grooming,13979,b14bca45
+2dad2376,Sophie's Pub,20581,9905fdcb
+f767c0b2,Gina's Tire Shop,6296,bbe7732e
+cec9b6a7,Ali's Pizzeria,24588,9089717c
+abcfca1f,Ivy's Auto Repair,15745,8599b8b9
+567b7dc0,Frank's Cafe,6730,d03ec9fe
+03a8e1b1,Joe's Pharmacy,14921,70894708
+21b1f6f0,Anna's Coffee Shop,1126,b14bca45
+972feaff,Tom's Bar & Grill,6602,8599b8b9
+d924eb4d,Frank's Bistro,18575,a1670c7f
+a5d2f97b,Lena's Massage Studio,20023,db6992c4
+422d0cac,Lena's Tire Shop,13581,7cdbe595
+bb43e079,Frank's Juice Bar,16997,9958ff8f
+a2ee429e,Nina's Bakery,18750,7ee0be8f
+5703276b,Nico's Butcher,10211,d03ec9fe
+9de408fc,Gina's Ice Cream Shop,23837,c047e82e
+f369aff6,Chloe's Juice Bar,15997,1ead54e3
+8fdf0b58,Nico's Pizzeria,7671,7ee0be8f
+1b8612cb,Rick's Ice Cream Shop,24067,4b60984f
+563448e6,Joe's Deli,13271,9958ff8f
+3d560c20,Anna's Fish Market,21923,0fe9b69b
+0d3a7dcb,Joe's Pizzeria,9876,9958ff8f
+5642142c,Ivy's Coffee Shop,3887,b14bca45
+0266619e,Mike's Massage Studio,10654,d49856db
+82497ef3,Sophie's Massage Studio,5086,70894708
+1fccdee4,Rick's Physiotherapy,19645,9958ff8f
+083a0844,Gina's Pizzeria,5180,8599b8b9
+4652839a,Oscar's Auto Repair,3841,d03ec9fe
+096c2461,Ali's Auto Repair,7040,8599b8b9
+2720a747,Sophie's Sushi Bar,20944,70894708
+87d1afad,Nico's Barber Shop,11304,7cdbe595
+b1eba17a,Tom's Ice Cream Shop,5758,9905fdcb
+596328bc,Sam's Coffee Shop,18010,c047e82e
+7794c377,Joe's Food Truck,17234,8599b8b9
+c967fa41,Oscar's Cafe,6014,bbe7732e
+59b0637e,Ivy's Cafe,2375,b14bca45
+101980f0,Tony's Bike Shop,2181,b14bca45
+3a39d636,Gina's Physiotherapy,23092,881bd0b4
+35b32bc0,Rick's Flower Shop,1490,7cdbe595
+14640176,Julia's Barber Shop,4729,9958ff8f
+e6dc8014,Kira's Pharmacy,6974,c047e82e
+f7e8f885,Ali's Deli,20918,d49856db
+b9dff877,Tony's Pet Grooming,20680,c047e82e
+b7f2e6f5,Maria's Flower Shop,19324,881bd0b4
+f6ed34d8,Sara's Hardware Store,22398,c047e82e
+ea49c2a4,Sophie's Nail Salon,2882,9089717c
+d4e7526f,Leo's Fish Market,22292,70894708
+9da9a001,Rob's Hair Studio,3987,a1670c7f
+12efeda6,Maria's Massage Studio,6585,c047e82e
+eee23eeb,Rick's Tire Shop,4159,70894708
+30e23f5c,Vito's Massage Studio,5530,a1670c7f
+b2de22d4,Maggie's Hair Studio,18065,0fe9b69b
+cc8f11bc,Leo's Physiotherapy,22638,9089717c
+1ad59da9,Maggie's Grocery,2073,d49856db
+6f2b0826,Vito's Nail Salon,14743,fef06a1e
+0ff22127,Frank's Hair Studio,19771,b14bca45
+4a10a8f5,Chloe's Bar & Grill,3693,8599b8b9
+26e7d6f9,Chloe's Tire Shop,10562,70894708
+069304fd,Vito's Tire Shop,5340,bbe7732e
+54377485,Sam's Bakery,3156,9905fdcb
+8972a1bb,Tony's Nail Salon,17184,9958ff8f
+088af37b,Ali's Sushi Bar,8966,1ead54e3
+0a8d8687,Oscar's Bakery,3580,9958ff8f
+74d2b022,Ben's Coffee Shop,8257,1ead54e3
+36498b2b,Joe's Cafe,3159,9905fdcb
+b8fe8198,Sam's Wine Bar,17172,7ee0be8f
+c1f29f0a,Nico's Auto Repair,14900,c047e82e
+8d283761,Anna's Bakery,12440,d49856db
+9911934a,Nico's Bakery,15678,1ead54e3
+58e6eb9a,Luca's Pharmacy,15436,fef06a1e
+95f672d2,Vito's Butcher,13021,0fe9b69b
+66146456,Rick's Smokehouse,7772,db6992c4
+fc33716b,Rick's Juice Bar,2627,0fe9b69b
+040e5173,Frank's Tire Shop,12664,db6992c4
+cb767d87,Julia's Ice Cream Shop,9219,9089717c
+59f84335,Maria's Bakery,24464,0fe9b69b
+c7964896,Chloe's Physiotherapy,19369,d03ec9fe
+d5b2ceb5,Ben's Auto Repair,10713,b14bca45
+61bafb56,Lena's Coffee Shop,9488,7cdbe595
+fab377e3,Maggie's Food Truck,3181,881bd0b4
+c804560c,Luca's Grocery,12594,1ead54e3
+12a764b8,Sophie's Bistro,19680,4b60984f
+f9470e2e,Ali's Nail Salon,8164,fef06a1e
+5e0d08de,Ben's Fish Market,19981,8599b8b9
+d2ad3580,Mike's Butcher,1901,8599b8b9
+cf99d6ff,Leo's Cafe,23444,3f220225
+cdfa5fb8,Nina's Pet Grooming,10290,db6992c4
+f5b7718a,Tony's Flower Shop,19061,1ead54e3
+2c406334,Dylan's Bike Shop,3881,d03ec9fe
+bfb6947f,Luca's Coffee Shop,14058,3f220225
+7c8251ab,Lena's Auto Repair,6622,70894708
+07c8d3d7,Sam's Physiotherapy,2378,7cdbe595
+1d69f47c,Luca's Bistro,18632,c047e82e
+f3c05206,Vito's Auto Repair,6650,8599b8b9
+8efdc1e2,Mike's Bike Shop,13433,881bd0b4
+540777f9,Julia's Nail Salon,23463,1ead54e3
+ea7d60f7,Anna's Bar & Grill,10456,0fe9b69b
+4e2fbebf,Nina's Flower Shop,8036,70894708
+698fbcf0,Nico's Pet Grooming,7487,881bd0b4
+02693f3e,Frank's Auto Repair,18442,881bd0b4
+2722a830,Nina's Tire Shop,19432,7ee0be8f
+32adc311,Anna's Physiotherapy,23499,7ee0be8f
+73874a4b,Chloe's Auto Repair,5248,70894708
+2b1ab10b,Ali's Grocery,19860,d49856db
+0093eee7,Nico's Sushi Bar,5603,9089717c
+38a6ea5e,Julia's Hardware Store,20937,9958ff8f
+eaa00fc5,Chloe's Coffee Shop,13632,db6992c4
+c0c88d29,Tony's Hair Studio,1220,b14bca45
+78349756,Rick's Bar & Grill,15226,1ead54e3
+eaae54e9,Julia's Deli,5818,70894708
+fcc59e55,Tom's Nail Salon,24576,d49856db
+58c6e891,Julia's Donut Shop,22007,d49856db
+e3ce29dd,Sam's Smokehouse,8349,db6992c4
+9702364a,Gina's Hardware Store,6618,d49856db
+c066f779,Anna's Pharmacy,10856,9089717c
+7b8d2988,Maria's Bistro,24593,d49856db
+6c0b4ff2,Dylan's Grocery,5576,b14bca45
+4af32c6b,Ben's Nail Salon,19255,a1670c7f
+f7dcc8b8,Rick's Pizzeria,16207,db6992c4
+81e6e155,Vito's Bar & Grill,2462,9089717c
+b39b1d6d,Lena's Flower Shop,22905,9958ff8f
+7b67af61,Oscar's Massage Studio,16905,a1670c7f
+b25b5c92,Frank's Pub,17252,a1670c7f
+336b2029,Sara's Pub,9236,70894708
+db47403f,Ivy's Barber Shop,8813,1ead54e3
+b4224049,Ben's Barber Shop,3068,70894708
+36243225,Rick's Barber Shop,6753,db6992c4
+cc34a1f7,Ali's Flower Shop,8237,d49856db
+56fbe793,Leo's Pharmacy,15175,9958ff8f
+ddf39776,Ivy's Pharmacy,24400,9089717c
+c5295398,Julia's Tire Shop,7191,0fe9b69b
+b0dd591e,Lena's Wine Bar,18898,d49856db
+9541e729,Chloe's Bistro,19982,7cdbe595
+edcda688,Tom's Tire Shop,15622,70894708
+d5f34ea0,Emma's Cafe,2001,0fe9b69b
+794f8acc,Maria's Hair Studio,18417,c047e82e
+8592426a,Emma's Tire Shop,15877,9089717c
+f6f61ecb,Maggie's Butcher,11232,9089717c
+94b6d2a0,Frank's Sushi Bar,24283,9905fdcb
+9e2ebc0f,Anna's Juice Bar,22435,9905fdcb
+0b895902,Chloe's Massage Studio,5476,bbe7732e
+ec4eb2b0,Dylan's Fish Market,17862,d49856db
+b3d66f39,Mike's Pub,1515,a1670c7f
+1264f6e2,Lena's Deli,13478,a1670c7f
+66753a33,Rob's Bistro,2191,db6992c4
+68051d73,Frank's Fish Market,11860,3f220225
+5c9ce0aa,Leo's Grocery,14448,8599b8b9
+2618b0b4,Sara's Grocery,7297,70894708
+aab71a6e,Rob's Pet Grooming,17655,4b60984f
+95d4583d,Sophie's Coffee Shop,9334,fef06a1e
+ce203ec1,Julia's Bike Shop,7008,70894708
+e5e908d6,Leo's Auto Repair,8987,8599b8b9
+beb0a72a,Mike's Flower Shop,4332,9958ff8f
+9a132d4e,Maggie's Pet Grooming,1787,d49856db
+4c3ab80d,Mike's Fish Market,7222,9958ff8f
+a2a3fe9c,Joe's Physiotherapy,10873,4b60984f
+d469d10f,Maggie's Coffee Shop,18006,c047e82e
+27998c01,Sam's Pet Grooming,21225,bbe7732e
+8bee7fa1,Dylan's Nail Salon,4676,9958ff8f
+b52d3b49,Tony's Smokehouse,3572,b14bca45
+bb67eb8c,Joe's Juice Bar,7915,8599b8b9
+0e4f6ca1,Oscar's Hair Studio,6033,1ead54e3
+548d95a4,Maggie's Donut Shop,8788,d49856db
+e0c8dece,Oscar's Barber Shop,16689,3f220225
+245c7bbf,Joe's Bistro,12452,fef06a1e
+c2f7f69c,Chloe's Hardware Store,22598,9905fdcb
+6ea1e8ce,Kira's Hardware Store,5712,881bd0b4
+60877ea3,Mike's Hair Studio,1066,9958ff8f
+b0387291,Frank's Nail Salon,16855,bbe7732e
+ad6cad09,Maria's Coffee Shop,13478,db6992c4
+157643d6,Vito's Physiotherapy,8533,9089717c
+90553836,Tom's Cafe,16103,a1670c7f
+3706712f,Oscar's Bar & Grill,5616,0fe9b69b
+a496777f,Kira's Auto Repair,14277,b14bca45
+e608b87c,Maria's Cafe,18524,70894708
+66aa9c48,Ali's Bike Shop,6730,70894708
+d7b0cc84,Tom's Flower Shop,11724,bbe7732e
+791adfa9,Chloe's Pharmacy,12772,1ead54e3
+d0f1af35,Anna's Grocery,24849,b14bca45
+c1139d6f,Rob's Food Truck,17268,b14bca45
+4e104b27,Luca's Massage Studio,21855,bbe7732e
+fd5165c0,Luca's Butcher,13940,db6992c4
+b0dbe805,Rick's Bike Shop,20723,db6992c4
+9ffff943,Tony's Pharmacy,17932,7cdbe595
+fb7a9fcd,Mike's Pet Grooming,15643,9958ff8f
+f2181f93,Rob's Physiotherapy,1198,1ead54e3
+62c31b02,Ivy's Tire Shop,17955,70894708
+745c5e70,Kira's Sushi Bar,18174,fef06a1e
+a3895b7f,Maria's Ice Cream Shop,10830,d03ec9fe
+563baf2b,Joe's Sushi Bar,14798,3f220225
+f64a7303,Ali's Bar & Grill,18558,db6992c4
+8b3a24b5,Dylan's Auto Repair,12469,7cdbe595
+ee9e1e35,Ali's Juice Bar,1178,1ead54e3
+b3a1d3fb,Julia's Butcher,19628,3f220225
+81239006,Nico's Hardware Store,21470,8599b8b9
+eb409946,Ben's Butcher,18118,4b60984f
+81869ce1,Leo's Pub,23616,3f220225
+42fbfddb,Ben's Bike Shop,1798,7ee0be8f
+e7bf4df3,Nico's Fish Market,8601,b14bca45
+8884f36c,Luca's Hair Studio,3795,9958ff8f
+1057b0aa,Leo's Bar & Grill,13496,7ee0be8f
+8861ae16,Lena's Fish Market,5588,9089717c
+6e8d2248,Emma's Ice Cream Shop,8297,9905fdcb
+6026c5c2,Sophie's Food Truck,4084,9905fdcb
+3182fa64,Rob's Butcher,12110,0fe9b69b
+90d0e4a7,Dylan's Massage Studio,1731,3f220225
+f52ff872,Ben's Hair Studio,2129,7cdbe595
+7e8d7348,Luca's Donut Shop,2605,fef06a1e
+770e0eb8,Emma's Sushi Bar,12970,db6992c4
+85900eaf,Leo's Pet Grooming,11937,0fe9b69b
+79afffae,Julia's Physiotherapy,12362,9089717c
+baeb5bcb,Ben's Food Truck,3933,a1670c7f
+89e8f554,Sophie's Bike Shop,16187,8599b8b9
+57f0e98a,Ivy's Pet Grooming,6074,bbe7732e
+27c38b6f,Tom's Coffee Shop,15037,9089717c
+fbb807df,Nina's Grocery,8099,7ee0be8f
+e7391897,Ivy's Juice Bar,18874,9905fdcb
+b3d7f6cd,Luca's Pizzeria,1893,70894708
+b9eeeaf1,Gina's Massage Studio,2390,1ead54e3
+dbbec684,Emma's Butcher,20773,d03ec9fe
+c46f3478,Sam's Bike Shop,5239,0fe9b69b
+222fb1c2,Anna's Pub,21863,7ee0be8f
+5e01a7e0,Luca's Auto Repair,19647,c047e82e
+14f02262,Frank's Pet Grooming,4432,9089717c
+b21d00c3,Julia's Hair Studio,3371,b14bca45
+c02d33cb,Tony's Massage Studio,21696,9958ff8f
+411d716a,Maria's Grocery,2515,7ee0be8f
+75742509,Ali's Food Truck,16906,fef06a1e
+8477e9cf,Emma's Nail Salon,7326,fef06a1e
+cd7e828c,Maria's Physiotherapy,15605,d49856db
+8301d0e1,Tony's Tire Shop,24472,bbe7732e
+bd4c59bc,Mike's Bakery,6586,bbe7732e
+840dfeed,Sam's Hardware Store,3917,d49856db
+a10db723,Tom's Butcher,23115,d03ec9fe
+291dac63,Lena's Cafe,16901,4b60984f
+e4d42bde,Luca's Tire Shop,18551,0fe9b69b
+922056e2,Anna's Barber Shop,22493,9089717c
+94bf8f77,Ivy's Donut Shop,21711,9958ff8f
+99ef4cd4,Vito's Bakery,23194,881bd0b4
+32c3e0e7,Anna's Pet Grooming,21039,c047e82e
+10035e92,Maria's Nail Salon,4793,b14bca45
+0dc8e2ee,Tom's Hardware Store,10947,fef06a1e
+fdc12d6a,Leo's Tire Shop,16859,db6992c4
+c3159d1a,Chloe's Smokehouse,24122,7ee0be8f
+f87996f5,Rob's Sushi Bar,2577,9958ff8f
+bf4db0c1,Frank's Deli,10488,d03ec9fe
+7d8d2243,Chloe's Barber Shop,19604,8599b8b9
+e40d73f8,Nico's Wine Bar,10164,a1670c7f
+8a6909da,Chloe's Food Truck,2030,881bd0b4
+00759276,Nico's Bike Shop,16881,9905fdcb
+3340b2f3,Rick's Pet Grooming,11785,d49856db
+c8aab779,Leo's Hair Studio,7691,d03ec9fe
+0d6365a7,Dylan's Tire Shop,21376,d03ec9fe
+ad3d0a59,Rob's Auto Repair,18297,7ee0be8f
+4cdc92a5,Julia's Pharmacy,7358,4b60984f
+28d03830,Luca's Massage Studio,19565,70894708
+ff5d373a,Sophie's Cafe,20581,0fe9b69b
+66ed5ec7,Tony's Pet Grooming,23424,70894708
+8dc90ccf,Lena's Pharmacy,2462,c047e82e
+8192ade8,Ivy's Pizzeria,16511,7cdbe595
+caccf0e5,Nico's Donut Shop,11570,db6992c4
+5d6e7cc5,Anna's Physiotherapy,16897,b14bca45
+f3e7392b,Emma's Barber Shop,12646,70894708
+c092838c,Lena's Bakery,16474,7ee0be8f
+e761180d,Ivy's Bar & Grill,8037,a1670c7f
+585322e6,Gina's Tire Shop,10499,7ee0be8f
+986776fe,Lena's Donut Shop,22378,a1670c7f
+3383249b,Rick's Physiotherapy,14386,d03ec9fe
+861882c3,Chloe's Pharmacy,22692,a1670c7f
+41431a13,Tony's Tire Shop,7221,9958ff8f
+54a39da8,Nina's Physiotherapy,24474,c047e82e
+6930681c,Luca's Hair Studio,8769,b14bca45
+8ef00196,Luca's Bistro,18071,7cdbe595
+c64f8ac2,Nina's Barber Shop,15356,7ee0be8f
+a1c5ab06,Ben's Flower Shop,22045,9958ff8f
+1f76deeb,Joe's Butcher,19278,fef06a1e
+72e6f4cd,Chloe's Auto Repair,8389,fef06a1e
+bd918b04,Oscar's Bar & Grill,5922,db6992c4
+c01af78b,Dylan's Coffee Shop,14639,3f220225
+b5de5771,Tony's Wine Bar,23706,d49856db
+556f0a9e,Sara's Fish Market,11003,7cdbe595
+a6f83046,Rick's Coffee Shop,20567,8599b8b9
+417fd959,Kira's Ice Cream Shop,21181,7ee0be8f
+01188036,Julia's Smokehouse,6178,9905fdcb
+5952712c,Sara's Pizzeria,16240,fef06a1e
+ae1ea0a4,Tony's Hardware Store,4968,b14bca45
+6aab945e,Maria's Ice Cream Shop,3716,d49856db
+26c3fd6b,Ivy's Hair Studio,17574,4b60984f
+09ecd27f,Nina's Donut Shop,14511,9905fdcb
+c8e907c9,Ali's Barber Shop,18719,9958ff8f
+0c4ce39d,Ali's Ice Cream Shop,9181,b14bca45
+5255a1f3,Oscar's Auto Repair,13995,9089717c
+d6296f98,Vito's Grocery,12298,8599b8b9
+03bd9b6e,Nico's Butcher,17762,fef06a1e
+d4ee0fb3,Frank's Sushi Bar,21213,70894708
+e49d9b95,Chloe's Flower Shop,7380,70894708
+0fe28c54,Joe's Deli,1615,b14bca45
+a6988b15,Maria's Flower Shop,19714,7ee0be8f
+ca930c15,Chloe's Sushi Bar,19138,8599b8b9
+56787edf,Rick's Hardware Store,1463,db6992c4
+29227429,Ali's Ice Cream Shop,10158,bbe7732e
+56711365,Chloe's Pet Grooming,21651,3f220225
+ecf60cf8,Tony's Massage Studio,4158,7cdbe595
+e184c9e2,Ali's Sushi Bar,21008,70894708
+b07a0436,Ben's Smokehouse,14434,1ead54e3
+451f9c1b,Tony's Flower Shop,5938,3f220225
+141ccfd3,Joe's Barber Shop,6417,70894708
+30e47bbb,Oscar's Deli,23388,a1670c7f
+6770b08e,Oscar's Sushi Bar,9881,1ead54e3
+b74ae2c7,Gina's Flower Shop,6603,8599b8b9
+2fe21402,Luca's Ice Cream Shop,3212,db6992c4
+7a430313,Rick's Auto Repair,23504,fef06a1e
+f3dd21b8,Rob's Coffee Shop,23202,d49856db
+c2a55f65,Ben's Tire Shop,17766,d49856db
+512c8660,Ben's Flower Shop,19640,bbe7732e
+136aa486,Nina's Food Truck,12695,1ead54e3
+2b8cc650,Julia's Smokehouse,18796,0fe9b69b
+0b634d22,Leo's Grocery,10775,b14bca45
+e5da6e62,Maria's Auto Repair,15559,bbe7732e
+3cf2462f,Chloe's Pet Grooming,7146,70894708
+187b5bd7,Tom's Juice Bar,1371,8599b8b9
+bc98e185,Lena's Juice Bar,23190,0fe9b69b
+745c1dac,Ali's Bike Shop,6565,b14bca45
+a6fc79ff,Oscar's Hardware Store,9802,a1670c7f
+fcb637e6,Gina's Massage Studio,9307,7ee0be8f
+e44b5c31,Tony's Ice Cream Shop,8437,3f220225
+21e41fb3,Frank's Nail Salon,1446,db6992c4
+ffbf3871,Luca's Tire Shop,2391,c047e82e
+24f74f15,Nico's Hair Studio,12516,0fe9b69b
+7158aebd,Chloe's Massage Studio,18724,9958ff8f
+44e06003,Tom's Massage Studio,16454,70894708
+1c6f8fc6,Joe's Auto Repair,20323,bbe7732e
+5de5f1ec,Anna's Bike Shop,12891,70894708
+3674781a,Emma's Bar & Grill,15998,a1670c7f
+5babdeea,Luca's Pub,6969,c047e82e
+c6a582fc,Maggie's Flower Shop,10265,4b60984f
+26561767,Sara's Massage Studio,16861,db6992c4
+7af6bf6a,Gina's Donut Shop,22197,7ee0be8f
+8bff2f80,Gina's Hair Studio,20953,0fe9b69b
+de5e6ce8,Ivy's Pizzeria,6454,c047e82e
+38a14dec,Sara's Massage Studio,4150,c047e82e
+aff3740a,Chloe's Physiotherapy,16386,9089717c
+aa4ee437,Julia's Pet Grooming,7414,bbe7732e
+424efbfe,Dylan's Smokehouse,5657,7cdbe595
+eca820c6,Nico's Donut Shop,24331,b14bca45
+ff45cf3f,Luca's Sushi Bar,11486,9905fdcb
+f3aac90c,Luca's Bistro,21046,0fe9b69b
+4afcaa5b,Maggie's Bike Shop,21866,bbe7732e
+768f45ca,Nico's Bike Shop,22181,db6992c4
+dc91878f,Maggie's Flower Shop,15894,4b60984f
+abd810fb,Vito's Fish Market,22452,7cdbe595
+60061cbd,Nico's Hardware Store,6480,db6992c4
+f3a636d8,Chloe's Food Truck,9033,fef06a1e
+ce5aadb1,Lena's Auto Repair,1983,bbe7732e
+9ba085f7,Rick's Hardware Store,22991,c047e82e
+e28301eb,Ben's Hardware Store,9543,c047e82e
+9142755a,Maria's Massage Studio,10916,70894708
+9eda4985,Dylan's Nail Salon,11143,bbe7732e
+afcf2b3e,Tony's Pub,16581,d03ec9fe
+571a812b,Tony's Sushi Bar,2907,3f220225
+26b5fc0c,Joe's Donut Shop,24308,4b60984f
+8775b7fe,Julia's Deli,10216,4b60984f
+c8412298,Oscar's Auto Repair,9737,9089717c
+9f5bd2cd,Sam's Bakery,14757,9089717c
+fbc7e128,Sara's Donut Shop,5174,c047e82e
+a1626f8b,Maggie's Sushi Bar,16708,70894708
+cc011f6d,Luca's Food Truck,24649,70894708
+434dac71,Joe's Wine Bar,10297,c047e82e
+0c6b7945,Sophie's Sushi Bar,2990,d03ec9fe
+74a6cbbf,Ivy's Auto Repair,6596,bbe7732e
+e63dd40f,Emma's Pet Grooming,17374,9905fdcb
+cbf77cec,Sara's Fish Market,21382,9905fdcb
+81d368be,Nina's Pizzeria,4775,0fe9b69b
+17c2086f,Gina's Wine Bar,22029,c047e82e
+987f8c52,Tom's Wine Bar,19445,fef06a1e
+eea2b742,Maria's Hardware Store,21871,0fe9b69b
+0234d579,Mike's Auto Repair,16706,bbe7732e
+238f4a3a,Ben's Sushi Bar,15645,8599b8b9
+ee1397e8,Oscar's Bike Shop,14668,7cdbe595
+aa837ba1,Leo's Nail Salon,16960,db6992c4
+59c17fb5,Anna's Physiotherapy,12357,7ee0be8f
+c03499e1,Frank's Physiotherapy,5435,d03ec9fe
+58b9d212,Kira's Flower Shop,20028,7ee0be8f
+38f37acc,Sophie's Hardware Store,16804,3f220225
+d773486c,Anna's Auto Repair,18429,bbe7732e

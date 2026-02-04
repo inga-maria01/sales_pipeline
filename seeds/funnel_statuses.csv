@@ -1,0 +1,8 @@
+status_id,status_name,status_description
+1,lead,Initial lead entry into the pipeline
+2,contacted,Customer has been contacted
+3,booked,Meeting has been booked
+4,performed,Meeting has taken place
+5,performed_won,Deal closed successfully
+6,performed_lost,"Meeting occurred, deal lost"
+7,churned,Customer has closed their Flatpay account
